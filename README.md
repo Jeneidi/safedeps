@@ -130,6 +130,16 @@ This is OSV.dev coverage on a hand-picked sample, not a universal guarantee --
 a package with zero indexed advisories is reported "OK" even if a CVE for it
 simply hasn't been filed yet.
 
+### Does grounding actually change a model's answer?
+
+Small best-effort check (real model calls, haiku/sonnet/opus): asked "is
+`<pkg>@<ver>` safe?" baseline (memory only, no tools) vs grounded (same
+question, the real `check_deps.py` report pasted in). On 6 scored
+baseline-vs-grounded pairs: baseline got **1/6** right (one partial credit;
+one answer was actively wrong, not just blank), grounded got **6/6** right
+with real CVE IDs and fix versions. Full transcript notes in
+[`bench/results.md`](bench/results.md#model-grounding-benchmark-best-effort-real-model-calls).
+
 ## What this is not
 
 Not a vulnerability scanner replacement for CI (use `npm audit`, `pip-audit`,
