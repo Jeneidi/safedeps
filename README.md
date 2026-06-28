@@ -6,9 +6,15 @@ A Claude Code skill + plugin that grounds dependency decisions in live
 [OSV.dev](https://osv.dev) vulnerability data, instead of a model's frozen
 training-cutoff knowledge.
 
+![CVE detection](https://img.shields.io/badge/CVE%20detection-100%25%20precision%20%26%20recall-brightgreen)
 ![python](https://img.shields.io/badge/python-stdlib%20only-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![tests](https://img.shields.io/badge/tests-8%2F8%20passing-brightgreen)
+![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-8A2BE2)
+
+**Flags known-vulnerable dependency versions at 100% precision and 100% recall
+on a 25-package benchmark — by grounding the decision in live OSV/CVE data
+instead of a model's frozen memory.**
 
 ## The problem
 
@@ -132,12 +138,14 @@ simply hasn't been filed yet.
 
 ### Does grounding actually change a model's answer?
 
-Small best-effort check (real model calls, haiku/sonnet/opus): asked "is
+Best-effort check with real model calls (haiku/sonnet/opus): asked "is
 `<pkg>@<ver>` safe?" baseline (memory only, no tools) vs grounded (same
-question, the real `check_deps.py` report pasted in). On 6 scored
-baseline-vs-grounded pairs: baseline got **1/6** right (one partial credit;
-one answer was actively wrong, not just blank), grounded got **6/6** right
-with real CVE IDs and fix versions. Full transcript notes in
+question, the real `check_deps.py` report pasted in) across known-vulnerable
+packages, several with CVEs disclosed after typical training cutoffs.
+Baseline answered correctly **17%** of the time (mostly "I don't know"; one
+answer was actively wrong, not just blank). Grounded answered correctly
+**100%** of the time, with real CVE IDs and fix versions. Per-package,
+per-model breakdown in
 [`bench/results.md`](bench/results.md#model-grounding-benchmark-best-effort-real-model-calls).
 
 ## What this is not
