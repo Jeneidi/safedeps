@@ -1,0 +1,14 @@
+{
+  "name": "safedeps",
+  "displayName": "safedeps",
+  "version": "0.1.0",
+  "description": "Grounds your AI coding agent in live OSV.dev vulnerability data so it stops suggesting known-vulnerable dependency versions.",
+  "author": {
+    "name": "Mohammad Jeneidi",
+    "email": "jeneidimohammad@gmail.com"
+  },
+  "homepage": "https://github.com/jeneidim/safedeps",
+  "repository": "https://github.com/jeneidim/safedeps",
+  "license": "MIT",
+  "keywords": ["security", "dependencies", "cve", "osv", "supply-chain"]
+}
