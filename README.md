@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="safedeps" width="400">
+  </picture>
+</p>
+
 # safedeps
 
 **Your AI's CVE knowledge is frozen. safedeps isn't.**
