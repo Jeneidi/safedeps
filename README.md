@@ -19,9 +19,12 @@ training-cutoff knowledge.
 ![tests](https://img.shields.io/badge/tests-8%2F8%20passing-brightgreen)
 ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-8A2BE2)
 
-**Flags known-vulnerable dependency versions at 100% precision and 100% recall
-on a 25-package benchmark — by grounding the decision in live OSV/CVE data
-instead of a model's frozen memory.**
+**safedeps catches software dependencies with known security flaws before your
+AI adds them to your project — flaws the AI misses on its own, because its
+security knowledge is frozen at training time and a vulnerable package still
+installs and runs normally. In our tests, the AI by itself caught only 17% of
+dangerous package versions; with safedeps it caught 100% — with zero false
+alarms.**
 
 ## The problem
 

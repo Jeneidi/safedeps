@@ -7,8 +7,8 @@
     "name": "Mohammad Jeneidi",
     "email": "jeneidimohammad@gmail.com"
   },
-  "homepage": "https://github.com/jeneidim/safedeps",
-  "repository": "https://github.com/jeneidim/safedeps",
+  "homepage": "https://github.com/Jeneidi/safedeps",
+  "repository": "https://github.com/Jeneidi/safedeps",
   "license": "MIT",
   "keywords": ["security", "dependencies", "cve", "osv", "supply-chain"]
 }

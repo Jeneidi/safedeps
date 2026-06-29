@@ -1,0 +1,14 @@
+{
+  "name": "safedeps",
+  "owner": {
+    "name": "Mohammad Jeneidi",
+    "email": "jeneidimohammad@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "safedeps",
+      "source": "./",
+      "description": "Grounds your AI coding agent in live OSV.dev vulnerability data so it stops suggesting known-vulnerable dependency versions."
+    }
+  ]
+}
